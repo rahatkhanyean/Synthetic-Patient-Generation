@@ -1,0 +1,5 @@
+dropout: 0.5
+hidden_channels: 16
+in_channels: 8
+learning_rate: 0.001
+out_channels: 8
